@@ -56,6 +56,8 @@ Sergiu Doncenco (Сергей Донченко), Молдова — serjdons@gma
 
 ## Медиа
 - Кинофильм «Род» (60 с, 1080p, голос + титры + монтаж): [video/ROD_film.mp4](video/ROD_film.mp4)
+- English subtitled version: [video/ROD_film_en.mp4](video/ROD_film_en.mp4)
+- Живой город — геймплей (32 с): [video/ROD_gameplay.mp4](video/ROD_gameplay.mp4)
 - Промо-видео (63 с, 1080p): [video/ROD_promo.mp4](video/ROD_promo.mp4)
 - Обложка: [video/ROD_poster.png](video/ROD_poster.png)
 - Пост для Telegram: [docs/06-пост-Telegram.md](docs/06-пост-Telegram.md)
