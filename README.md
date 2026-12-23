@@ -53,3 +53,9 @@ MIT (см. `LICENSE`).
 
 ## Контакты
 Sergiu Doncenco (Сергей Донченко), Молдова — serjdons@gmail.com, @stormram7G, github.com/dvdtok.
+
+## Медиа
+- Промо-видео (63 с, 1080p): [video/ROD_promo.mp4](video/ROD_promo.mp4)
+- Обложка: [video/ROD_poster.png](video/ROD_poster.png)
+- Пост для Telegram: [docs/06-пост-Telegram.md](docs/06-пост-Telegram.md)
+
